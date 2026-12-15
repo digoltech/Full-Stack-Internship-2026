@@ -1,0 +1,95 @@
+From 522f437e9f6ae7c24749a86c339d3c07580c6391 Mon Sep 17 00:00:00 2001
+From: Training Demo <training@example.com>
+Date: Tue, 15 Dec 2026 11:34:32 +0000
+Subject: [PATCH] fix(lib): respect maxLength in truncateOnWord and handle text
+ without spaces
+
+truncateOnWord ignored its maxLength argument (it always cut at 148
+characters) and returned only "..." for text with no spaces, because
+lastIndexOf(" ") returned -1. Profile and booking pages pass the bio or
+event description through it for the og:description tag, so a bio
+written in Japanese or Chinese produced a link preview of just "...".
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01XLt11p2wa7yNqi78Fd3xLp
+---
+ packages/lib/text.test.ts | 28 ++++++++++++++++++++++++++--
+ packages/lib/text.ts      | 19 +++++++++----------
+ 2 files changed, 35 insertions(+), 12 deletions(-)
+
+diff --git a/packages/lib/text.test.ts b/packages/lib/text.test.ts
+index 4d60a46..81f697f 100644
+--- a/packages/lib/text.test.ts
++++ b/packages/lib/text.test.ts
+@@ -1,6 +1,5 @@
+ import { describe, expect, it } from "vitest";
+-
+-import { truncate } from "./text";
++import { truncate, truncateOnWord } from "./text";
+ 
+ describe("Text util tests", () => {
+   describe("fn: truncate", () => {
+@@ -69,4 +68,29 @@ describe("Text util tests", () => {
+       }
+     });
+   });
++
++  describe("fn: truncateOnWord", () => {
++    it("should return the original text when it is not longer than the max length", () => {
++      expect(truncateOnWord("Book a call with me", 50)).toEqual("Book a call with me");
++    });
++
++    it("should respect the max length passed in", () => {
++      const text = "Book a 30 minute intro call with me to talk about your product roadmap";
++      const result = truncateOnWord(text, 30);
++
++      expect(result).toEqual("Book a 30 minute intro call...");
++      expect(result.length).toBeLessThanOrEqual(30);
++    });
++
++    it("should not add the ellipsis when ellipsis is false", () => {
++      expect(truncateOnWord("Book a 30 minute intro call with me", 20, false)).toEqual("Book a 30 minute");
++    });
++
++    it("should cut mid-word when the text has no spaces, instead of returning only the ellipsis", () => {
++      const text = "日本語の自己紹介".repeat(30);
++      const result = truncateOnWord(text, 158);
++
++      expect(result).toEqual(`${text.slice(0, 155)}...`);
++    });
++  });
+ });
+diff --git a/packages/lib/text.ts b/packages/lib/text.ts
+index d9d28ea..f99766c 100644
+--- a/packages/lib/text.ts
++++ b/packages/lib/text.ts
+@@ -4,17 +4,16 @@ export const truncate = (text: string, maxLength: number, ellipsis = true) => {
+   return `${text.slice(0, maxLength - 3)}${ellipsis ? "..." : ""}`;
+ };
+ 
+-export const truncateOnWord = (text: string, maxLength: number, ellipsis = true) => {
++export const truncateOnWord = (text: string, maxLength: number, ellipsis = true): string => {
+   if (text.length <= maxLength) return text;
+ 
+-  // First split on maxLength chars
+-  let truncatedText = text.substring(0, 148);
++  let suffix = "";
++  if (ellipsis) suffix = "...";
++  const cutLength = maxLength - suffix.length;
++  // Searching from cutLength (not cutLength - 1) keeps a word that ends exactly at the limit.
++  const lastSpace = text.lastIndexOf(" ", cutLength);
++  // Text without spaces (e.g. Japanese or Chinese) has no word boundary, so cut it mid-word.
++  if (lastSpace <= 0) return `${text.slice(0, cutLength)}${suffix}`;
+ 
+-  // Then split on the last space, this way we split on the last word,
+-  // which looks just a bit nicer.
+-  truncatedText = truncatedText.substring(0, Math.min(truncatedText.length, truncatedText.lastIndexOf(" ")));
+-
+-  if (ellipsis) truncatedText += "...";
+-
+-  return truncatedText;
++  return `${text.slice(0, lastSpace)}${suffix}`;
+ };
+-- 
+2.43.0
+

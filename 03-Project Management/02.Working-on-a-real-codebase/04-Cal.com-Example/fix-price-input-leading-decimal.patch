@@ -1,0 +1,85 @@
+From a2fc7718791d61fd4a8685d4e5d495692e7c3dfa Mon Sep 17 00:00:00 2001
+From: Training Demo <training@example.com>
+Date: Tue, 15 Dec 2026 11:34:32 +0000
+Subject: [PATCH] Fix PriceInput ignoring amounts typed without a leading zero
+
+parseLocaleAwareCurrencyString returned null for ".99" and ",50":
+both style checks require the separator index to be > 0, and a
+separator-only string falls through to the final null branch. PriceInput
+then reported null cents, so typing ".99" left the amount empty.
+Prefixing a 0 when the string starts with a separator lets the existing
+US/Euro detection handle it.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01XLt11p2wa7yNqi78Fd3xLp
+AI-Model: claude-opus-5-5
+AI-Provider: Anthropic
+AI-Prompt: (summarised) Use Gumroad as a worked example for interns:
+ understand the codebase, find a bug, and resolve it end to end,
+ locally only.
+---
+ app/javascript/components/PriceInput.test.tsx | 16 ++++++++++++++++
+ app/javascript/utils/price.test.ts            |  6 ++++++
+ app/javascript/utils/price.ts                 |  2 ++
+ 3 files changed, 24 insertions(+)
+
+diff --git a/app/javascript/components/PriceInput.test.tsx b/app/javascript/components/PriceInput.test.tsx
+index c75c405e..6845ab34 100644
+--- a/app/javascript/components/PriceInput.test.tsx
++++ b/app/javascript/components/PriceInput.test.tsx
+@@ -224,6 +224,22 @@ describe("PriceInput amount typing", () => {
+     expect(onChange).toHaveBeenLastCalledWith(790_000);
+   });
+ 
++  it("reads an amount typed without a leading zero", () => {
++    const { input, onChange, type } = renderAmount("usd");
++    type(".99");
++
++    expect(input.value).toBe("0.99");
++    expect(onChange).toHaveBeenLastCalledWith(99);
++  });
++
++  it("reads a comma decimal typed without a leading zero", () => {
++    const { input, onChange, type } = renderAmount("eur");
++    type(",50");
++
++    expect(input.value).toBe(",50");
++    expect(onChange).toHaveBeenLastCalledWith(50);
++  });
++
+   it("caps the fraction at two digits", () => {
+     const { input, onChange, type } = renderAmount("usd");
+     type("1.999");
+diff --git a/app/javascript/utils/price.test.ts b/app/javascript/utils/price.test.ts
+index b6744e44..1564e21f 100644
+--- a/app/javascript/utils/price.test.ts
++++ b/app/javascript/utils/price.test.ts
+@@ -57,6 +57,12 @@ describe("parseUnitStringToPriceCents", () => {
+     expect(parseUnitStringToPriceCents("$1.50", false)).toBe(150);
+   });
+ 
++  it("parses an amount with no integer part", () => {
++    expect(parseUnitStringToPriceCents(".99", false)).toBe(99);
++    expect(parseUnitStringToPriceCents("$.99", false)).toBe(99);
++    expect(parseUnitStringToPriceCents(",50", false)).toBe(50);
++  });
++
+   it("returns NaN for non-numeric input that strips to an empty string", () => {
+     // Characterization: "abc" strips to "", which parseFloat turns into NaN
+     // rather than the null path used for locale-ambiguous input. Pinned to
+diff --git a/app/javascript/utils/price.ts b/app/javascript/utils/price.ts
+index 41d23885..9579ddf6 100644
+--- a/app/javascript/utils/price.ts
++++ b/app/javascript/utils/price.ts
+@@ -36,6 +36,8 @@ const parseLocaleAwareCurrencyString = (currencyString: string): string | null =
+ 
+   // Remove all non-numericals, period and comma
+   let parsedCurrency = currencyString.replace(/[^0-9.,]/gu, "");
++  // ".99" and ",50" have no integer part, so the separator sits at index 0 and neither style below matches.
++  if (/^[.,]/u.test(parsedCurrency)) parsedCurrency = `0${parsedCurrency}`;
+   const negativePrefix = /\s*-/u.exec(currencyString) ? "-" : "",
+     lastPeriodIndex = parsedCurrency.lastIndexOf("."),
+     lastCommaIndex = parsedCurrency.lastIndexOf(","),
+-- 
+2.43.0
+

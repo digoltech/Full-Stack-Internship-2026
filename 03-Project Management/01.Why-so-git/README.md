@@ -40,17 +40,7 @@ flowchart LR
 
 ---
 
-## Week 1 at a glance
 
-| Day | Modules | Goal by the end of the day |
-|---|---|---|
-| **Mon** | 01 | Git installed; a local repo with 5+ commits |
-| **Tue** | 03 + 04 | 3 PRs merged in the practice repo, all correctly named |
-| **Wed** | 02 | Every intern has resolved a merge conflict alone |
-| **Thu** | 05 | The real project runs on every laptop |
-| **Fri** | 07 | Every intern has a real PR open and has posted a standup |
-
-Full plan: [07 · Week 1 training plan](07-project-workflow-management.md#10-week-1-training-plan-and-ramp-up).
 
 ---
 

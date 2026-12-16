@@ -1,10 +1,10 @@
 # 08 · Exercises and Quiz
 
-> **00 Start from 0** · [← Brand kit](07-brand-kit.md) · [Index](README.md)
+> **00 Start from 0** · [← Brand kit](07-brand-kit.md)
 
 ---
 
-## The "Project Discovery" assignment (first week)
+## Hands-on task: Project Discovery (first week)
 
 Pick **one real project** and produce a single notes document (a Markdown file in your own notes, not committed to the project) with these 8 sections. Your lead reviews it.
 
@@ -29,6 +29,65 @@ Pick **one real project** and produce a single notes document (a Markdown file i
 | X4 | List 5 **edge cases** for "apply a coupon" | Includes one money edge case |
 | X5 | Find a button that does not follow the **voice and tone** guide and rewrite its text | Rewritten text says what happens |
 | X6 | Calculate the contrast for `#6B7280` text on white (the answer is in the quiz) | Calculation shown |
+
+## Multiple-choice questions
+
+Choose one answer for each question before opening the answer key.
+
+1. A browser sends a request to load an order. Which sequence best describes a typical web architecture?
+   - A. Database → browser → server
+   - B. Browser/client → server/API → database (and, when needed, third-party services)
+   - C. Third-party service → database → browser
+   - D. CSS → database → server
+2. Where must permission to refund an order be enforced?
+   - A. Only by hiding the refund button
+   - B. Only in a design specification
+   - C. On the server, with the UI also reflecting the user's permissions
+   - D. In the browser URL
+3. A payment provider redirects the customer to a "success" page. What should the application use as authoritative confirmation that payment completed?
+   - A. The page title
+   - B. A verified payment-provider webhook or server-side confirmation
+   - C. The customer's browser history
+   - D. A screenshot of the page
+4. What is the main purpose of a design token such as `--color-primary`?
+   - A. To store customer passwords
+   - B. To give a named, reusable design value a consistent source
+   - C. To replace all accessibility checks
+   - D. To make every button a different colour
+5. Which set covers the common non-content screen states?
+   - A. Loading, empty, error and success
+   - B. Header, footer, sidebar and modal
+   - C. Login, signup, logout and delete
+   - D. HTML, CSS, JavaScript and JSON
+6. A user changes an order ID in the URL and can see another customer's order. What is the core missing control?
+   - A. A larger button
+   - B. A server-side ownership/authorization check
+   - C. A loading spinner
+   - D. A different font
+7. A feature is requested, but the project brief explicitly excludes it from this release. What should you do?
+   - A. Add it quietly while working on a related task
+   - B. Include it in the current PR to save time
+   - C. Record it for later and confirm the current priority with the lead
+   - D. Delete the project brief
+8. Why should the server calculate or validate an order total?
+   - A. The browser can be changed or bypassed, so it cannot be trusted as the source of truth
+   - B. The server always has a faster screen
+   - C. The UI cannot display numbers
+   - D. It removes the need for tests
+
+<details>
+<summary><b>MCQ answer key</b></summary>
+
+1. **B** — the client calls the server, which applies business rules and reads/writes data or calls services.
+2. **C** — the server enforces authorization; the UI should still avoid offering unavailable actions.
+3. **B** — a verified provider event or server-side status check is evidence the server can trust.
+4. **B** — tokens centralize reusable design decisions.
+5. **A** — these states make loading and failure outcomes explicit instead of showing a blank screen.
+6. **B** — the server must check the requesting user's access to that specific order.
+7. **C** — keep the release scope clear and ask what should be prioritized instead.
+8. **A** — client-side values can be manipulated; the server must validate important business data.
+
+</details>
 
 ## Quiz
 
@@ -73,4 +132,4 @@ Pick **one real project** and produce a single notes document (a Markdown file i
 
 ---
 
-**You have finished "Start from 0".** Next: the [Git course](../git-course/README.md), then the [codebase course](../codebase-course/01-reading-code-you-didnt-write.md) and [Working with AI](../working-with-ai-1/README.md).
+**You have finished "Start from 0".** Next: the [Git course](../01.Why-so-git/README.md), then [working on a real codebase](../02.Working-on-a-real-codebase/01-reading-code-you-didnt-write.md) and [Working with AI](../03.Make-AI-your-Teammate/README.md).

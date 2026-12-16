@@ -39,3 +39,7 @@ flowchart LR
 ```
 
 You do **not** need all five tools. Pick one, learn it well, and move to Part 2.
+
+## Practice and review
+
+After working through the topics, complete the [exercises and quiz](02-exercises-and-quiz.md). They cover agentic coding, safe tool use, reviewing changes, and the worked example.

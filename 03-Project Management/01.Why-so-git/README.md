@@ -37,6 +37,7 @@ flowchart LR
 | 05 | [Project files, `.env` and security](05-project-files-env-security.md) | What to commit and what never to, `.gitignore`, `.env`, README, templates, important files, leaked secrets | Day 4 |
 | 06 | [GitHub Actions and automation](06-github-actions-automation.md) | CI/CD, workflows, fixing failing checks, secrets in Actions, Dependabot, deployments | Week 2 |
 | 07 | [Managing the whole project](07-project-workflow-management.md) | Roles, project setup, boards, the daily workflow, standups, releases, Week 1 plan, exercises | Day 5, then daily |
+| 08 | [Exercises and assessment](08-exercises-and-assessment.md) | MCQs, practical Git tasks, and review questions across all seven modules | After module 07 |
 
 ---
 

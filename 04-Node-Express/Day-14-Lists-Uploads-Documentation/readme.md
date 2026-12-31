@@ -4,9 +4,9 @@ Three features that almost every real API needs: large lists, files, and documen
 
 ## Lessons
 
-- [14.1 — Pagination, Filtering and Sorting](01.Topic/14.1-Pagination-Filtering-Sorting.md)
-- [14.2 — File Uploads with Multer](01.Topic/14.2-File-Uploads-with-Multer.md)
-- [14.3 — API Documentation with Swagger](01.Topic/14.3-API-Documentation-with-Swagger.md)
+- [14.1 — Pagination, Filtering and Sorting](01.Topics/14.1-Pagination-Filtering-Sorting.md)
+- [14.2 — File Uploads with Multer](01.Topics/14.2-File-Uploads-with-Multer.md)
+- [14.3 — API Documentation with Swagger](01.Topics/14.3-API-Documentation-with-Swagger.md)
 
 ## Practice
 

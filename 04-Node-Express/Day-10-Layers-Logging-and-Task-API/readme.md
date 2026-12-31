@@ -4,9 +4,9 @@ Your API works. Can someone else find a bug in it in five minutes? Today is abou
 
 ## Lessons
 
-- [10.1 — Routes, Controllers and Services](01.Topic/10.1-Routes-Controllers-Services.md): one job for each layer.
-- [10.2 — Logging with Pino](01.Topic/10.2-Logging-with-Pino.md): useful logs without secrets.
-- [10.3 — Debugging a Backend](01.Topic/10.3-Debugging-a-Backend.md): a method, breakpoints and common errors.
+- [10.1 — Routes, Controllers and Services](01.Topics/10.1-Routes-Controllers-Services.md): one job for each layer.
+- [10.2 — Logging with Pino](01.Topics/10.2-Logging-with-Pino.md): useful logs without secrets.
+- [10.3 — Debugging a Backend](01.Topics/10.3-Debugging-a-Backend.md): a method, breakpoints and common errors.
 
 ## Practice
 

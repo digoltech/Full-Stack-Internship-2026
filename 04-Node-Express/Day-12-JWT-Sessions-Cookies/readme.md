@@ -4,9 +4,9 @@ The server checked the password. How does it recognise the same person on the ne
 
 ## Lessons
 
-- [12.1 — Sessions and Tokens](01.Topic/12.1-Sessions-and-Tokens.md): two ways to stay logged in, and how cookies work.
-- [12.2 — JWT and Protected Routes](01.Topic/12.2-JWT-and-Protected-Routes.md): create, send and check a token.
-- [12.3 — Refresh Tokens and Logout](01.Topic/12.3-Refresh-Tokens-and-Logout.md): short tokens without annoying the user.
+- [12.1 — Sessions and Tokens](01.Topics/12.1-Sessions-and-Tokens.md): two ways to stay logged in, and how cookies work.
+- [12.2 — JWT and Protected Routes](01.Topics/12.2-JWT-and-Protected-Routes.md): create, send and check a token.
+- [12.3 — Refresh Tokens and Logout](01.Topics/12.3-Refresh-Tokens-and-Logout.md): short tokens without annoying the user.
 
 ## Practice
 

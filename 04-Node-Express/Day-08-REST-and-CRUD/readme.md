@@ -4,8 +4,8 @@ Anyone can make an API that works. Today you design one that another developer c
 
 ## Lessons
 
-- [8.1 — REST API Design](01.Topic/8.1-REST-API-Design.md): resources, URLs, methods and status codes.
-- [8.2 — Building CRUD](01.Topic/8.2-Building-CRUD.md): create, read, update and delete for products.
+- [8.1 — REST API Design](01.Topics/8.1-REST-API-Design.md): resources, URLs, methods and status codes.
+- [8.2 — Building CRUD](01.Topics/8.2-Building-CRUD.md): create, read, update and delete for products.
 
 ## Practice
 

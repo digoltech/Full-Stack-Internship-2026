@@ -4,8 +4,8 @@ You have tested by hand in Postman for two weeks. Today the computer does it for
 
 ## Lessons
 
-- [15.1 — Testing with Vitest](01.Topic/15.1-Testing-with-Vitest.md): test rules without a server.
-- [15.2 — API Tests with Supertest](01.Topic/15.2-API-Tests-with-Supertest.md): test real requests, login and permissions.
+- [15.1 — Testing with Vitest](01.Topics/15.1-Testing-with-Vitest.md): test rules without a server.
+- [15.2 — API Tests with Supertest](01.Topics/15.2-API-Tests-with-Supertest.md): test real requests, login and permissions.
 
 ## Practice
 

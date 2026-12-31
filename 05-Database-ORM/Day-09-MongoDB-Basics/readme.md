@@ -4,9 +4,9 @@ A second kind of database. Data looks like the JavaScript objects you already kn
 
 ## Lessons
 
-- [9.1 — Documents and Collections](01.Topic/9.1-Documents-and-Collections.md): a new way of storing, and the setup.
-- [9.2 — Finding Documents](01.Topic/9.2-Finding-Documents.md): filters, arrays and nested fields.
-- [9.3 — Changing Documents](01.Topic/9.3-Changing-Documents.md): update operators, and safe changes.
+- [9.1 — Documents and Collections](01.Topics/9.1-Documents-and-Collections.md): a new way of storing, and the setup.
+- [9.2 — Finding Documents](01.Topics/9.2-Finding-Documents.md): filters, arrays and nested fields.
+- [9.3 — Changing Documents](01.Topics/9.3-Changing-Documents.md): update operators, and safe changes.
 
 ## Practice
 

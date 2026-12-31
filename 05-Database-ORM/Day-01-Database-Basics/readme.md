@@ -4,9 +4,9 @@ Your JSON files lost data when two people saved at the same moment, and became s
 
 ## Lessons
 
-- [1.1 — What Is a Database?](01.Topic/1.1-What-Is-a-Database.md): why not files, and SQL compared with NoSQL.
-- [1.2 — Tables, Keys and ER Diagrams](01.Topic/1.2-Tables-Keys-and-ER-Diagrams.md): design data before you create it.
-- [1.3 — PostgreSQL Setup and First Table](01.Topic/1.3-PostgreSQL-Setup-and-First-Table.md): install, connect, and create a table with rules.
+- [1.1 — What Is a Database?](01.Topics/1.1-What-Is-a-Database.md): why not files, and SQL compared with NoSQL.
+- [1.2 — Tables, Keys and ER Diagrams](01.Topics/1.2-Tables-Keys-and-ER-Diagrams.md): design data before you create it.
+- [1.3 — PostgreSQL Setup and First Table](01.Topics/1.3-PostgreSQL-Setup-and-First-Table.md): install, connect, and create a table with rules.
 
 ## Practice
 

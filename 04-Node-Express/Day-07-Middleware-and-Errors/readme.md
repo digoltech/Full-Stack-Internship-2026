@@ -4,9 +4,9 @@ If you understand one idea in Express, make it **middleware**. Logging, login ch
 
 ## Lessons
 
-- [7.1 — How Middleware Works](01.Topic/7.1-How-Middleware-Works.md): the chain, `next()` and order.
-- [7.2 — Writing Useful Middleware](01.Topic/7.2-Writing-Useful-Middleware.md): a logger, a request ID and a configurable check.
-- [7.3 — Central Error Handling](01.Topic/7.3-Central-Error-Handling.md): one place for every error.
+- [7.1 — How Middleware Works](01.Topics/7.1-How-Middleware-Works.md): the chain, `next()` and order.
+- [7.2 — Writing Useful Middleware](01.Topics/7.2-Writing-Useful-Middleware.md): a logger, a request ID and a configurable check.
+- [7.3 — Central Error Handling](01.Topics/7.3-Central-Error-Handling.md): one place for every error.
 
 ## Practice
 

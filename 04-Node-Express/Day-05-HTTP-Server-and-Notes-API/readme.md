@@ -4,9 +4,9 @@ Today you build a real web server with **no framework**. It takes more code than
 
 ## Lessons
 
-- [5.1 — Your First HTTP Server](01.Topic/5.1-Your-First-HTTP-Server.md): requests, responses and ports.
-- [5.2 — Routing and JSON Bodies](01.Topic/5.2-Routing-and-JSON-Bodies.md): methods, paths, IDs and reading a body.
-- [5.3 — Environment Variables](01.Topic/5.3-Environment-Variables.md): settings and secrets outside the code.
+- [5.1 — Your First HTTP Server](01.Topics/5.1-Your-First-HTTP-Server.md): requests, responses and ports.
+- [5.2 — Routing and JSON Bodies](01.Topics/5.2-Routing-and-JSON-Bodies.md): methods, paths, IDs and reading a body.
+- [5.3 — Environment Variables](01.Topics/5.3-Environment-Variables.md): settings and secrets outside the code.
 
 ## Practice
 

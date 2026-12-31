@@ -4,9 +4,9 @@ MongoDB can answer business questions too. Then comes the question every intervi
 
 ## Lessons
 
-- [11.1 — Aggregation Pipelines](01.Topic/11.1-Aggregation-Pipelines.md): reports, step by step.
-- [11.2 — MongoDB Indexes](01.Topic/11.2-MongoDB-Indexes.md): measure and speed up.
-- [11.3 — SQL or NoSQL?](01.Topic/11.3-SQL-or-NoSQL.md): decide with reasons, not with fashion.
+- [11.1 — Aggregation Pipelines](01.Topics/11.1-Aggregation-Pipelines.md): reports, step by step.
+- [11.2 — MongoDB Indexes](01.Topics/11.2-MongoDB-Indexes.md): measure and speed up.
+- [11.3 — SQL or NoSQL?](01.Topics/11.3-SQL-or-NoSQL.md): decide with reasons, not with fashion.
 
 ## Practice
 

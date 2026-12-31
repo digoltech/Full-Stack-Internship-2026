@@ -4,9 +4,9 @@ Mongoose brings structure and rules to MongoDB. The big question of the day: put
 
 ## Lessons
 
-- [10.1 — Schemas and Models](01.Topic/10.1-Schemas-and-Models.md): connect, describe and save.
-- [10.2 — Queries, Validation and Populate](01.Topic/10.2-Queries-Validation-Populate.md): daily work, and the errors that appear.
-- [10.3 — Embed or Reference?](01.Topic/10.3-Embed-or-Reference.md): the most important design decision in MongoDB.
+- [10.1 — Schemas and Models](01.Topics/10.1-Schemas-and-Models.md): connect, describe and save.
+- [10.2 — Queries, Validation and Populate](01.Topics/10.2-Queries-Validation-Populate.md): daily work, and the errors that appear.
+- [10.3 — Embed or Reference?](01.Topics/10.3-Embed-or-Reference.md): the most important design decision in MongoDB.
 
 ## Practice
 

@@ -4,9 +4,9 @@ Real projects are split into many files and use code written by others. Today co
 
 ## Lessons
 
-- [2.1 — Modules in Node](01.Topic/2.1-Modules-in-Node.md): ES modules, CommonJS and built-in modules.
-- [2.2 — npm and package.json](01.Topic/2.2-npm-and-package-json.md): installing, scripts, versions and the lockfile.
-- [2.3 — npm, pnpm and Bun Compared](01.Topic/2.3-npm-pnpm-and-Bun.md): what each tool is, how they differ and how to choose.
+- [2.1 — Modules in Node](01.Topics/2.1-Modules-in-Node.md): ES modules, CommonJS and built-in modules.
+- [2.2 — npm and package.json](01.Topics/2.2-npm-and-package-json.md): installing, scripts, versions and the lockfile.
+- [2.3 — npm, pnpm and Bun Compared](01.Topics/2.3-npm-pnpm-and-Bun.md): what each tool is, how they differ and how to choose.
 
 ## Practice
 

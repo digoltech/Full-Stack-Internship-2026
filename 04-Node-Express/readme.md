@@ -46,7 +46,7 @@ Next: [Database and ORM](../05-Database-ORM/readme.md)
 ```text
 Day-NN-Name/
 ├── readme.md     summary, outcomes and a session guide for the trainer
-├── 01.Topic/     up to three lessons
+├── 01.Topics/     up to three lessons
 └── 02.Task/      an exercise with answers, and a task or project
 ```
 

@@ -4,8 +4,8 @@ In React you called a login API. Today you build one, starting with the most imp
 
 ## Lessons
 
-- [11.1 — Storing Passwords Safely](01.Topic/11.1-Storing-Passwords-Safely.md): hashing, salt and bcrypt.
-- [11.2 — Signup and Login](01.Topic/11.2-Signup-and-Login.md): the two flows, step by step.
+- [11.1 — Storing Passwords Safely](01.Topics/11.1-Storing-Passwords-Safely.md): hashing, salt and bcrypt.
+- [11.2 — Signup and Login](01.Topics/11.2-Signup-and-Login.md): the two flows, step by step.
 
 ## Practice
 

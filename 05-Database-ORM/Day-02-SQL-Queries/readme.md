@@ -4,9 +4,9 @@ Today you learn to ask a database questions. The five words `SELECT`, `WHERE`, `
 
 ## Lessons
 
-- [2.1 — Reading Data with SELECT](01.Topic/2.1-Reading-Data-with-SELECT.md): choose, filter, sort and page.
-- [2.2 — Insert, Update and Delete](01.Topic/2.2-Insert-Update-Delete.md): change data without an accident.
-- [2.3 — Counting and Grouping](01.Topic/2.3-Counting-and-Grouping.md): totals, averages and groups.
+- [2.1 — Reading Data with SELECT](01.Topics/2.1-Reading-Data-with-SELECT.md): choose, filter, sort and page.
+- [2.2 — Insert, Update and Delete](01.Topics/2.2-Insert-Update-Delete.md): change data without an accident.
+- [2.3 — Counting and Grouping](01.Topics/2.3-Counting-and-Grouping.md): totals, averages and groups.
 
 ## Practice
 

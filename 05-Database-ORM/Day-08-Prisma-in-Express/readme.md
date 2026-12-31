@@ -4,9 +4,9 @@ Express, validation, layers, and now a real database with an ORM. Today all the 
 
 ## Lessons
 
-- [8.1 — Prisma in Your Layers](01.Topic/8.1-Prisma-in-Your-Layers.md): repositories, error translation, and a separate test database.
-- [8.2 — Transactions with Prisma](01.Topic/8.2-Transactions-with-Prisma.md): place an order safely.
-- [8.3 — The N+1 Problem](01.Topic/8.3-The-N-plus-1-Problem.md): one page, 101 queries, and how to fix it.
+- [8.1 — Prisma in Your Layers](01.Topics/8.1-Prisma-in-Your-Layers.md): repositories, error translation, and a separate test database.
+- [8.2 — Transactions with Prisma](01.Topics/8.2-Transactions-with-Prisma.md): place an order safely.
+- [8.3 — The N+1 Problem](01.Topics/8.3-The-N-plus-1-Problem.md): one page, 101 queries, and how to fix it.
 
 ## Practice
 

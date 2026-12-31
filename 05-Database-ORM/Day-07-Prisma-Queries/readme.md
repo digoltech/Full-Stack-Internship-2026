@@ -4,9 +4,9 @@ You can describe data. Today you work with it: create, read, change and delete, 
 
 ## Lessons
 
-- [7.1 — CRUD with Prisma](01.Topic/7.1-CRUD-with-Prisma.md): the basic methods and their errors.
-- [7.2 — Relations and Selecting Fields](01.Topic/7.2-Relations-and-Selecting-Fields.md): load connected data, but only what you need.
-- [7.3 — Filters, Pages and Totals](01.Topic/7.3-Filters-Pages-and-Totals.md): search, sort, page and calculate.
+- [7.1 — CRUD with Prisma](01.Topics/7.1-CRUD-with-Prisma.md): the basic methods and their errors.
+- [7.2 — Relations and Selecting Fields](01.Topics/7.2-Relations-and-Selecting-Fields.md): load connected data, but only what you need.
+- [7.3 — Filters, Pages and Totals](01.Topics/7.3-Filters-Pages-and-Totals.md): search, sort, page and calculate.
 
 ## Practice
 

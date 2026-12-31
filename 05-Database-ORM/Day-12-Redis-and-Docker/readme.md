@@ -4,9 +4,9 @@ Two tools you find in nearly every company: a very fast memory for repeated answ
 
 ## Lessons
 
-- [12.1 — Caching with Redis](01.Topic/12.1-Caching-with-Redis.md): answer from memory.
-- [12.2 — Keeping the Cache Correct](01.Topic/12.2-Keeping-the-Cache-Correct.md): clearing, shared rate limits, and what happens when Redis is gone.
-- [12.3 — Docker and Docker Compose](01.Topic/12.3-Docker-and-Compose.md): pack your app and start everything with one command.
+- [12.1 — Caching with Redis](01.Topics/12.1-Caching-with-Redis.md): answer from memory.
+- [12.2 — Keeping the Cache Correct](01.Topics/12.2-Keeping-the-Cache-Correct.md): clearing, shared rate limits, and what happens when Redis is gone.
+- [12.3 — Docker and Docker Compose](01.Topics/12.3-Docker-and-Compose.md): pack your app and start everything with one command.
 
 ## Practice
 

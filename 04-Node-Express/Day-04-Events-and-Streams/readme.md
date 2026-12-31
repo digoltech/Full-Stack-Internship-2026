@@ -4,9 +4,9 @@ How can a program with 200 MB of memory process a 5 GB file? By never holding th
 
 ## Lessons
 
-- [4.1 — Events and EventEmitter](01.Topic/4.1-Events-and-EventEmitter.md): announce that something happened, and let other code react.
-- [4.2 — Buffers and Streams](01.Topic/4.2-Buffers-and-Streams.md): process data piece by piece.
-- [4.3 — Pipelines and Large Files](01.Topic/4.3-Pipelines-and-Large-Files.md): connect streams safely and read files line by line.
+- [4.1 — Events and EventEmitter](01.Topics/4.1-Events-and-EventEmitter.md): announce that something happened, and let other code react.
+- [4.2 — Buffers and Streams](01.Topics/4.2-Buffers-and-Streams.md): process data piece by piece.
+- [4.3 — Pipelines and Large Files](01.Topics/4.3-Pipelines-and-Large-Files.md): connect streams safely and read files line by line.
 
 ## Practice
 

@@ -4,9 +4,9 @@ This week you typed SQL by hand. Today your Express app does it. The JSON files 
 
 ## Lessons
 
-- [5.1 — Connecting with pg](01.Topic/5.1-Connecting-with-pg.md): connection strings, pools and the first query.
-- [5.2 — Safe Queries and SQL Injection](01.Topic/5.2-Safe-Queries-and-SQL-Injection.md): the most famous attack on databases, and the simple defence.
-- [5.3 — Repositories and Transactions in Node](01.Topic/5.3-Repositories-and-Transactions-in-Node.md): SQL in the right layer.
+- [5.1 — Connecting with pg](01.Topics/5.1-Connecting-with-pg.md): connection strings, pools and the first query.
+- [5.2 — Safe Queries and SQL Injection](01.Topics/5.2-Safe-Queries-and-SQL-Injection.md): the most famous attack on databases, and the simple defence.
+- [5.3 — Repositories and Transactions in Node](01.Topics/5.3-Repositories-and-Transactions-in-Node.md): SQL in the right layer.
 
 ## Practice
 

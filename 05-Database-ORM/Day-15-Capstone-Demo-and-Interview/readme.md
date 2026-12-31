@@ -4,8 +4,8 @@ The last day. You show what you built, and practise how to talk about it. In a j
 
 ## Lessons
 
-- [15.1 — Presenting Your Project](01.Topic/15.1-Presenting-Your-Project.md): a clear story in ten minutes.
-- [15.2 — Backend Interview Questions](01.Topic/15.2-Backend-Interview-Questions.md): questions with short answers.
+- [15.1 — Presenting Your Project](01.Topics/15.1-Presenting-Your-Project.md): a clear story in ten minutes.
+- [15.2 — Backend Interview Questions](01.Topics/15.2-Backend-Interview-Questions.md): questions with short answers.
 
 ## Practice
 

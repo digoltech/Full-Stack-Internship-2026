@@ -4,9 +4,9 @@ You split data into several tables so that each fact is stored once. Today you p
 
 ## Lessons
 
-- [3.1 — Joining Tables](01.Topic/3.1-Joining-Tables.md): `INNER JOIN` and `LEFT JOIN`.
-- [3.2 — Reports with Several Tables](01.Topic/3.2-Reports-with-Several-Tables.md): joins with grouping, and a common counting trap.
-- [3.3 — Subqueries and WITH](01.Topic/3.3-Subqueries-and-WITH.md): solve a hard question in small steps.
+- [3.1 — Joining Tables](01.Topics/3.1-Joining-Tables.md): `INNER JOIN` and `LEFT JOIN`.
+- [3.2 — Reports with Several Tables](01.Topics/3.2-Reports-with-Several-Tables.md): joins with grouping, and a common counting trap.
+- [3.3 — Subqueries and WITH](01.Topics/3.3-Subqueries-and-WITH.md): solve a hard question in small steps.
 
 ## Practice
 

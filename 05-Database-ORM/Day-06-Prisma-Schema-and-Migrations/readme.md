@@ -4,9 +4,9 @@ Last week you wrote SQL as text inside JavaScript. This week a tool writes most 
 
 ## Lessons
 
-- [6.1 — What Is an ORM?](01.Topic/6.1-What-Is-an-ORM.md): what it does for you, and what it costs.
-- [6.2 — The Prisma Schema](01.Topic/6.2-The-Prisma-Schema.md): install Prisma and describe the shop.
-- [6.3 — Migrations and Seeding](01.Topic/6.3-Migrations-and-Seeding.md): change a database safely, step by step.
+- [6.1 — What Is an ORM?](01.Topics/6.1-What-Is-an-ORM.md): what it does for you, and what it costs.
+- [6.2 — The Prisma Schema](01.Topics/6.2-The-Prisma-Schema.md): install Prisma and describe the shop.
+- [6.3 — Migrations and Seeding](01.Topics/6.3-Migrations-and-Seeding.md): change a database safely, step by step.
 
 ## Practice
 

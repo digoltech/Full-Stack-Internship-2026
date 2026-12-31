@@ -4,9 +4,9 @@ Your app leaves your laptop. From now on, real people depend on it, and a mistak
 
 ## Lessons
 
-- [13.1 — Managed Databases and Settings](01.Topic/13.1-Managed-Databases-and-Settings.md): where the data lives, and how your app reaches it.
-- [13.2 — Migrations and Backups in Production](01.Topic/13.2-Migrations-and-Backups.md): change without downtime, and recover after an accident.
-- [13.3 — Deploying the API](01.Topic/13.3-Deploying-the-API.md): from Git to a live URL.
+- [13.1 — Managed Databases and Settings](01.Topics/13.1-Managed-Databases-and-Settings.md): where the data lives, and how your app reaches it.
+- [13.2 — Migrations and Backups in Production](01.Topics/13.2-Migrations-and-Backups.md): change without downtime, and recover after an accident.
+- [13.3 — Deploying the API](01.Topics/13.3-Deploying-the-API.md): from Git to a live URL.
 
 ## Practice
 

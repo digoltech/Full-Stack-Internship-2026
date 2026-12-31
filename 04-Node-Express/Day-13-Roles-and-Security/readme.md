@@ -4,9 +4,9 @@ You know **who** the user is. Today you decide **what they may do**, and protect
 
 ## Lessons
 
-- [13.1 — Roles and Ownership](01.Topic/13.1-Roles-and-Ownership.md): authorisation in the right place.
-- [13.2 — CORS Explained](01.Topic/13.2-CORS-Explained.md): why the browser blocks your React app, and the correct fix.
-- [13.3 — Rate Limits, Headers and a Security Checklist](01.Topic/13.3-Rate-Limits-Headers-Checklist.md): practical protection for every API.
+- [13.1 — Roles and Ownership](01.Topics/13.1-Roles-and-Ownership.md): authorisation in the right place.
+- [13.2 — CORS Explained](01.Topics/13.2-CORS-Explained.md): why the browser blocks your React app, and the correct fix.
+- [13.3 — Rate Limits, Headers and a Security Checklist](01.Topics/13.3-Rate-Limits-Headers-Checklist.md): practical protection for every API.
 
 ## Practice
 

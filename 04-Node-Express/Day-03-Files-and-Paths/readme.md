@@ -4,9 +4,9 @@ A browser cannot freely open files on a computer. A server can. Today you read, 
 
 ## Lessons
 
-- [3.1 — Reading and Writing Files](01.Topic/3.1-Reading-and-Writing-Files.md): `fs/promises`, JSON files and folders.
-- [3.2 — Paths That Work Everywhere](01.Topic/3.2-Paths-That-Work-Everywhere.md): `path`, `import.meta.dirname` and path safety.
-- [3.3 — Handling Errors in Node](01.Topic/3.3-Handling-Errors-in-Node.md): error codes, custom errors and clean failure.
+- [3.1 — Reading and Writing Files](01.Topics/3.1-Reading-and-Writing-Files.md): `fs/promises`, JSON files and folders.
+- [3.2 — Paths That Work Everywhere](01.Topics/3.2-Paths-That-Work-Everywhere.md): `path`, `import.meta.dirname` and path safety.
+- [3.3 — Handling Errors in Node](01.Topics/3.3-Handling-Errors-in-Node.md): error codes, custom errors and clean failure.
 
 ## Practice
 

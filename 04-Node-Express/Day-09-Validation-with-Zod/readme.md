@@ -4,8 +4,8 @@ Yesterday you wrote many `if` statements to check input. Today you describe what
 
 ## Lessons
 
-- [9.1 — Schemas with Zod](01.Topic/9.1-Schemas-with-Zod.md): describe and check data.
-- [9.2 — Validation Middleware](01.Topic/9.2-Validation-Middleware.md): validate body, params and query in one reusable step.
+- [9.1 — Schemas with Zod](01.Topics/9.1-Schemas-with-Zod.md): describe and check data.
+- [9.2 — Validation Middleware](01.Topics/9.2-Validation-Middleware.md): validate body, params and query in one reusable step.
 
 ## Practice
 

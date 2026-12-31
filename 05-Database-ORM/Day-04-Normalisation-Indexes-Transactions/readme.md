@@ -4,9 +4,9 @@ Three topics that separate "it works on my computer" from "it works with a milli
 
 ## Lessons
 
-- [4.1 — Normalisation](01.Topic/4.1-Normalisation.md): store each fact once.
-- [4.2 — Indexes and Fast Queries](01.Topic/4.2-Indexes-and-Fast-Queries.md): find one row among a million.
-- [4.3 — Transactions](01.Topic/4.3-Transactions.md): all or nothing, even when two users act at once.
+- [4.1 — Normalisation](01.Topics/4.1-Normalisation.md): store each fact once.
+- [4.2 — Indexes and Fast Queries](01.Topics/4.2-Indexes-and-Fast-Queries.md): find one row among a million.
+- [4.3 — Transactions](01.Topics/4.3-Transactions.md): all or nothing, even when two users act at once.
 
 ## Practice
 

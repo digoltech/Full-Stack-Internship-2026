@@ -4,9 +4,9 @@ Until now you built screens that asked *someone else's* server for data. Today y
 
 ## Lessons
 
-- [1.1 — How a Backend Works](01.Topic/1.1-How-a-Backend-Works.md): client, server, database, and why the rules live on the server.
-- [1.2 — HTTP Requests and Responses](01.Topic/1.2-HTTP-Requests-and-Responses.md): methods, status codes, headers and JSON bodies.
-- [1.3 — The Node.js Runtime](01.Topic/1.3-Node-Runtime.md): running JavaScript without a browser, and why Node handles many users at once.
+- [1.1 — How a Backend Works](01.Topics/1.1-How-a-Backend-Works.md): client, server, database, and why the rules live on the server.
+- [1.2 — HTTP Requests and Responses](01.Topics/1.2-HTTP-Requests-and-Responses.md): methods, status codes, headers and JSON bodies.
+- [1.3 — The Node.js Runtime](01.Topics/1.3-Node-Runtime.md): running JavaScript without a browser, and why Node handles many users at once.
 
 ## Practice
 

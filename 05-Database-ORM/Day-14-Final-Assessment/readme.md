@@ -4,7 +4,7 @@ Six weeks in one day. The assessment shows you and your trainer what you can do 
 
 ## Prepare
 
-- [14.1 — Revision Map](01.Topic/14.1-Revision-Map.md): everything important on a few pages, with links to the lessons.
+- [14.1 — Revision Map](01.Topics/14.1-Revision-Map.md): everything important on a few pages, with links to the lessons.
 
 ## Assessment
 

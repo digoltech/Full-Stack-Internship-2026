@@ -56,7 +56,7 @@ Loading a file again resets the data.
 ```text
 Day-NN-Name/
 ├── readme.md     summary, outcomes and a session guide for the trainer
-├── 01.Topic/     up to three lessons
+├── 01.Topics/     up to three lessons
 └── 02.Task/      an exercise with answers, and a task or project
 ```
 
@@ -65,9 +65,9 @@ Day-NN-Name/
 | Tool | From day | How |
 |---|---|---|
 | Node.js LTS, 22.18 or newer, or 24.11 or newer | 5 | Already installed |
-| PostgreSQL | 1 | [Lesson 1.3](Day-01-Database-Basics/01.Topic/1.3-PostgreSQL-Setup-and-First-Table.md) |
-| MongoDB and mongosh, or an Atlas account | 9 | [Lesson 9.1](Day-09-MongoDB-Basics/01.Topic/9.1-Documents-and-Collections.md) |
-| Docker Desktop | 12, useful earlier | [Lesson 12.3](Day-12-Redis-and-Docker/01.Topic/12.3-Docker-and-Compose.md) |
+| PostgreSQL | 1 | [Lesson 1.3](Day-01-Database-Basics/01.Topics/1.3-PostgreSQL-Setup-and-First-Table.md) |
+| MongoDB and mongosh, or an Atlas account | 9 | [Lesson 9.1](Day-09-MongoDB-Basics/01.Topics/9.1-Documents-and-Collections.md) |
+| Docker Desktop | 12, useful earlier | [Lesson 12.3](Day-12-Redis-and-Docker/01.Topics/12.3-Docker-and-Compose.md) |
 
 The course uses **Prisma 7** and **Mongoose 9**. Install the versions shown in the lessons. Newer main versions can have different commands.
 

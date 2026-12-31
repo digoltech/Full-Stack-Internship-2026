@@ -4,9 +4,9 @@ On Day 5 you wrote routing, body parsing and responses by hand. **Express** give
 
 ## Lessons
 
-- [6.1 — Your First Express Server](01.Topic/6.1-Your-First-Express-Server.md): setup and the first routes.
-- [6.2 — Routes, Params and Query](01.Topic/6.2-Routes-Params-and-Query.md): reading data from the URL, and route order.
-- [6.3 — Requests, Responses and Routers](01.Topic/6.3-Requests-Responses-and-Routers.md): JSON bodies, response helpers and splitting routes into files.
+- [6.1 — Your First Express Server](01.Topics/6.1-Your-First-Express-Server.md): setup and the first routes.
+- [6.2 — Routes, Params and Query](01.Topics/6.2-Routes-Params-and-Query.md): reading data from the URL, and route order.
+- [6.3 — Requests, Responses and Routers](01.Topics/6.3-Requests-Responses-and-Routers.md): JSON bodies, response helpers and splitting routes into files.
 
 ## Practice
 

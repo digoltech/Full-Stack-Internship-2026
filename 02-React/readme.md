@@ -13,4 +13,4 @@
 - `Day-19`: Frontend performance measurement and optimization.
 - `Day-20`: [React and frontend project ideas](Day-20-Project-Ideas/readme.md) — a project guide plus 7 Easy, 7 Medium, and 7 Hard ideas.
 
-Each day contains a `readme.md` summary and an `Exercise-Day-[number].md` task file.
+Each day contains a `readme.md` summary, a `01.Topics` folder for topic files, and a `02.Task` folder for task files (such as `Exercise-Day-[number].md`).

@@ -4,10 +4,10 @@ Learn to select and use a React UI library without treating it as a substitute f
 
 ## Lessons
 
-- [17.1 — UI Libraries and Ant Design](17.1-UI-Libraries-and-Ant-Design.md): component-library concepts, installation, tables, forms, and practical checks.
-- [17.2 — Choosing a Component Library](17.2-Choosing-a-Component-Library.md): compare Ant Design, MUI, Bootstrap, Chakra UI, and other approaches.
-- [17.3 — Headless Components, Radix, and shadcn/ui](17.3-Headless-Components-and-shadcn-ui.md): behavior versus styling, source ownership, and accessible dialogs.
-- [Day 17 Exercise](Exercise-Day-17.md): build a responsive, searchable team directory.
+- [17.1 — UI Libraries and Ant Design](01.Topics/17.1-UI-Libraries-and-Ant-Design.md): component-library concepts, installation, tables, forms, and practical checks.
+- [17.2 — Choosing a Component Library](01.Topics/17.2-Choosing-a-Component-Library.md): compare Ant Design, MUI, Bootstrap, Chakra UI, and other approaches.
+- [17.3 — Headless Components, Radix, and shadcn/ui](01.Topics/17.3-Headless-Components-and-shadcn-ui.md): behavior versus styling, source ownership, and accessible dialogs.
+- [Day 17 Exercise](02.Task/Exercise-Day-17.md): build a responsive, searchable team directory.
 
 ## Learning Outcomes
 

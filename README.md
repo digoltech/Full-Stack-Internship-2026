@@ -26,6 +26,19 @@ Build modern, reactive user interfaces.
 - **Day 14**: Architecture, Tailwind CSS, and Git Workflow.
 - **Day 15**: Final React Assessment (MCQs, Debugging, and Coding Tasks).
 
+### 4. Node and Express (`/04-Node-Express`)
+Build the backend for your applications. Three weeks, 15 days.
+- **Day 01 - Day 05**: Node.js, modules, npm, pnpm and Bun, files, streams, and an HTTP server.
+- **Day 06 - Day 10**: Express, middleware, REST, validation, and clean architecture.
+- **Day 11 - Day 15**: Login, JWT, roles, security, file uploads, and API testing.
+
+### 5. Database and ORM (`/05-Database-ORM`)
+Store data safely and go live. Three weeks, 15 days.
+- **Day 01 - Day 05**: PostgreSQL, SQL queries, joins, indexes, transactions, and SQL from Node.js.
+- **Day 06 - Day 10**: Prisma, then MongoDB and Mongoose.
+- **Day 11 - Day 13**: Aggregation, Redis, Docker, deployment, and backups.
+- **Day 14 - Day 15**: Final assessment, capstone demo, and mock interview.
+
 ## 🛠️ Getting Started
 
 1. **Clone the Repository**:
@@ -33,7 +46,7 @@ Build modern, reactive user interfaces.
    git clone https://github.com/digoltech/Full-Stack-Internship-2026.git
    ```
 2. **Follow the Order**: Start with the `0-index` folder and proceed sequentially through JavaScript and then React.
-3. **Complete Exercises**: Each day includes a `readme.md` for summary and an `Exercise-Day-NN.md` for practical application.
+3. **Complete Exercises**: Each day includes a `readme.md` for summary, topic files in `01.Topics`, and task files in `02.Task`.
 
 ## 📅 Meeting Link
 For live sessions and doubt clearing, join the Google Meet:

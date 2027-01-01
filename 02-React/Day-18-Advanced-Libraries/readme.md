@@ -4,9 +4,9 @@ Learn how focused libraries can improve form validation, remote-data handling, a
 
 ## Lessons
 
-- [18.1 — Forms with React Hook Form and Zod](01.Topics/18.1-Forms-with-React-Hook-Form-and-Zod.md): schemas, field registration, accessible errors, submission, and server failures.
-- [18.2 — Server State with TanStack Query](01.Topics/18.2-Server-State-with-TanStack-Query.md): provider setup, queries, query keys, mutations, caching, and request states.
-- [18.3 — Motion and Icons](01.Topics/18.3-Motion-and-Icons.md): purposeful transitions, reduced motion, and accessible Lucide icons.
+- [18.1 — Forms with React Hook Form and Zod](01.Topics/React-23%20Form%20Fiesta%20%E2%80%93%20React%20Hook%20Form%20%26%20Zod%20Validation.md): schemas, field registration, accessible errors, submission, and server failures.
+- [18.2 — Server State with TanStack Query](01.Topics/React-24%20Server%20State%20Safari%20%E2%80%93%20TanStack%20Query%20%26%20Data%20Fetching.md): provider setup, queries, query keys, mutations, caching, and request states.
+- [18.3 — Motion and Icons](01.Topics/React-25%20Motion%20Mayhem%20%E2%80%93%20Icons%20%26%20Animations.md): purposeful transitions, reduced motion, and accessible Lucide icons.
 - [Day 18 Exercise](02.Task/Exercise-Day-18.md): build a workshop registration admin feature using the tools together.
 
 ## Learning Outcomes

@@ -4,7 +4,7 @@ Choose a practical project, build it to a professional standard, and publish the
 
 ## Start Here
 
-- [20.0 — Project Guide and Standards](01.Topics/20.0-Project-Guide-and-Standards.md): tech stack, quality checklist, folder structure, Git and commit conventions, README, testing, deployment, references, and presentation tips.
+- [20.0 — Project Guide and Standards](01.Topics/React-30%20Project%20Playbook%20%E2%80%93%20Guide%20%26%20Standards.md): tech stack, quality checklist, folder structure, Git and commit conventions, README, testing, deployment, references, and presentation tips.
 
 ## Project Ideas
 
